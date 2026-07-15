@@ -17,10 +17,9 @@
         
         <configuration>
             <suiteXmlFiles>
-            <suiteXmlFile>properties.xml</suiteXmlFile>
+            <suiteXmlFile>pom.xml</suiteXmlFile>
             </suiteXmlFiles>
           </configuration>
-       
         </plugin>
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
